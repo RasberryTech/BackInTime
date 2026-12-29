@@ -9,3 +9,6 @@ No.
 
 # Am I going to vibecode this because I don't know how to code with Swift or C/C++
 No.
+# am i doing anything about this
+no.
+and i think i should quit.
